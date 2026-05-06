@@ -1,0 +1,10 @@
+[project]
+name = "05-utils"
+version = "0.0.1"
+description = "Utilities for VeilVision project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=4.13.0.92",
+    "rich>=15.0.0",
+]
