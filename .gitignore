@@ -1,4 +1,7 @@
-mediamtx/
+mediamtx/LICENSE
+mediamtx/mediamtx.exe
+mediamtx/mediamtx.yml
+recordings/
 
 # Python-generated files
 __pycache__/
